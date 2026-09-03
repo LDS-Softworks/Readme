@@ -10,7 +10,7 @@
 ## What is "LDST Softworks"?
 LDST Softworks is a single-person movement in pro of [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), following the ideals of "Simplicity", "Reliability" and "Non-UNIX" software under the [MIT License](https://en.wikipedia.org/wiki/MIT_License) type.
 
-## Why "LDS"?
+## Why "LDST"?
 LDST Stands for "Lilly's Development Studio Technologies", as of this movement was created(and maintained) by [Liliana Kagetsu Aizawa Ritsuki (A.K.A. "Lilly")](https://github.com/jossganerYT156), the head developer of LDST and main reason for such to exist.
 
 ## Contributions
