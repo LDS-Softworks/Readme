@@ -1,33 +1,33 @@
-# LDS Softworks LLC
+# LDST Softworks
 ![LDS' 2022 Logo Design](https://lillydevstudios.neocities.org/home/favicon.jpg)
 ## Readme
 
 # Socials and Links:
-- [LDS Softworks Website](https://softworks.aizawallc.org)
-- [LDS Softworks X/Twitter account](https://x.com/LDS_SoftwrksLLC)
-- [LDS Softworks' repositories](https://github.com/LDS-Softworks)
+- [LDST Softworks Website](https://softworks.aizawallc.org)
+- [LDST Softworks X/Twitter account](https://x.com/LDS_SoftwrksLLC)
+- [LDST Softworks' repositories](https://github.com/LDS-Softworks)
 
-## What is "LDS Softworks"?
-LDS Softworks LLC is a single-person movement in pro of [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), following the ideals of "Simplicity", "Reliability" and "Non-UNIX" software under the [MIT License](https://en.wikipedia.org/wiki/MIT_License) type.
+## What is "LDST Softworks"?
+LDST Softworks is a single-person movement in pro of [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software), following the ideals of "Simplicity", "Reliability" and "Non-UNIX" software under the [MIT License](https://en.wikipedia.org/wiki/MIT_License) type.
 
 ## Why "LDS"?
-LDS Stands for "Lilly's Development Studio", as of this movement was created(and maintained) by [Liliana Aizawa(A.K.A. "Lilly")](https://github.com/jossganerYT156), the head developer of LDS and main reason for such to exist.
+LDST Stands for "Lilly's Development Studio Technologies", as of this movement was created(and maintained) by [Liliana Kagetsu Aizawa Ritsuki (A.K.A. "Lilly")](https://github.com/jossganerYT156), the head developer of LDST and main reason for such to exist.
 
 ## Contributions
-Contributions are gladly taken into account, and you can contribute to LDS Softworks LLC's repositories by following this example:
+Contributions are gladly taken into account, and you can contribute to LDST Softworks' repositories by following this example:
 ```c
 //
 // @brief example function for attribution.
-// @author Liliana Aizawa @ LDS Softworks LLC
+// @author Liliana Aizawa @ LDST Softworks
 //
-//  This function, is an example as of how you may format your contributions to LDS Softworks' repositories.
+//  This function, is an example as of how you may format your contributions to LDST Softworks' repositories.
 //  This is an example C function, that does nothing, but, normally this would be explained in detail or as best of your ability.
 //  TODOS:
 //    - Here, an example TODO tag of missing functionality... we are missing everything here, since this is an example.
 //
 
 void exampleFunction() {
-    // Your implementation here.
+    // TODO: Your implementation here.
 }
 // .. other stuff..
 // In function call of your implementation, specify what it is gonna do on that specific context.
