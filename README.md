@@ -1,9 +1,12 @@
 # LDST Softworks
-![LDS' 2022 Logo Design](https://lillydevstudios.neocities.org/home/favicon.jpg)
+![LDST' 2026 Logo Design by 「相澤李月・リリアナ影月」](%E3%80%8CLDST%20Softworks%20Logo%E3%80%8D%E3%81%AE%E3%83%AA%E3%83%AA%E3%82%A2%E3%83%8A%E5%BD%B1%E6%9C%88%E7%9B%B8%E6%BE%A4%E6%9D%8E%E6%9C%88.png)
 ## Readme
 
 # Socials and Links:
 - [LDST Softworks Website](https://softworks.aizawallc.org)
+- [LDST Softworks Legalities(aizawallc.org)](https://softworks.aizawallc.org/Legal)
+- [LDST Softworks Legalities(neocites)](https://lillydevstudios.neocities.org/Legal/)
+- [LDST's Reddit Community](https://www.reddit.com/r/LDS_Softworks)
 - [LDST Softworks X/Twitter account](https://x.com/LDS_SoftwrksLLC)
 - [LDST Softworks' repositories](https://github.com/LDS-Softworks)
 
